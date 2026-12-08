@@ -148,6 +148,8 @@ public enum ModelFunctionEnum {
     FINANCE_YEAR_DOWNLOAD_MONTH_CLASSIFIED(ClzConstant.FINANCE_YEAR_QUERY + ".downloadClassifiedYear", ModelEnum.FINANCE_YEAR.getKey(),"downloadClassifiedYear", ModelEnum.FINANCE_YEAR.getValue() + "_下载某年分类汇总"),
     FINANCE_YEAR_DOWNLOAD_CLASSIFIED(ClzConstant.FINANCE_YEAR_QUERY + ".downloadClassified", ModelEnum.FINANCE_YEAR.getKey(),"downloadClassified", ModelEnum.FINANCE_YEAR.getValue() + "_下载分类汇总"),
     FINANCE_YEAR_GET_LAST_DOWNLOAD_COUNT(ClzConstant.FINANCE_YEAR_QUERY + ".getLastDownloadCount", ModelEnum.FINANCE_YEAR.getKey(),"getLastDownloadCount", ModelEnum.FINANCE_YEAR.getValue() + "_获取可导出excel次数"),
+    FINANCE_YEAR_MONTH_LIST(ClzConstant.FINANCE_YEAR_QUERY + ".getYearMonthList", ModelEnum.FINANCE_YEAR.getKey(),"getYearMonthList", ModelEnum.FINANCE_YEAR.getValue() + "_查询年月"),
+
 
     FINANCE_TRANSACTION_TYPE_ADD(ClzConstant.FINANCE_TRANSACTION_TYPE_COMMAND + ".add", ModelEnum.FINANCE_TRANSACTION_TYPE.getKey(),"add", ModelEnum.FINANCE_TRANSACTION_TYPE.getValue() + "_新增"),
     FINANCE_TRANSACTION_TYPE_DEL(ClzConstant.FINANCE_TRANSACTION_TYPE_COMMAND + ".delete", ModelEnum.FINANCE_TRANSACTION_TYPE.getKey(),"delete", ModelEnum.FINANCE_TRANSACTION_TYPE.getValue() + "_删除"),
