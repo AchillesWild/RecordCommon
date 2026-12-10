@@ -263,6 +263,7 @@ public enum ModelFunctionEnum {
 
     PRODUCT_OUTPUT_YEAR_LIST(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".getPageList", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"getPageList", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "_查询列表"),
     PRODUCT_OUTPUT_YEAR_LIST_YEAR(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".getYearPageList", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"getYearPageList", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "_查询列表"),
+    PRODUCT_OUTPUT_YEAR_MONTH_LIST(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".getYearMonthList", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"getYearMonthList", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "_查询年月"),
     PRODUCT_OUTPUT_YEAR_DOWNLOAD(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".download", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"download", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "下载"),
     PRODUCT_OUTPUT_YEAR_DOWNLOAD_DETAIL(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".downloadYearDetail", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"downloadYearDetail", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "下载某年明细"),
     PRODUCT_OUTPUT_YEAR_GET_SUM(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".getSumNumber", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"getSumNumber", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "_查询某个计量物的汇总"),
