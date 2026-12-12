@@ -90,7 +90,7 @@ public enum ModelFunctionEnum {
     FINANCE_GET_IMG(ClzConstant.FINANCE_QUERY + ".getBigImg", ModelEnum.FINANCE.getKey(),"getBigImg", ModelEnum.FINANCE.getValue() + "_获取大图"),
     FINANCE_GET_LAST_DOWNLOAD_COUNT(ClzConstant.FINANCE_QUERY + ".getLastDownloadCount", ModelEnum.FINANCE.getKey(),"getLastDownloadCount", ModelEnum.FINANCE.getValue() + "_获取可导出excel次数"),
     FINANCE_GET_BY_ID_AND_CON(ClzConstant.FINANCE_QUERY + ".getByIdAndCon", ModelEnum.FINANCE.getKey(),"getByIdAndCon", ModelEnum.FINANCE.getValue() + "_根据id和其它条件查询"),
-    FINANCE_LIST_SIMPLE(ClzConstant.FINANCE_QUERY + ".getSimpleListByTradeDate", ModelEnum.FINANCE_CALENDAR.getKey(),"getSimpleListByTradeDate", ModelEnum.FINANCE_CALENDAR.getValue() + "_根据日期查询列表"),
+    FINANCE_CALENDAR(ClzConstant.FINANCE_QUERY + ".getSimpleListByTradeDate", ModelEnum.FINANCE_CALENDAR.getKey(),"getSimpleListByTradeDate", ModelEnum.FINANCE_CALENDAR.getValue() + "_根据日期查询列表"),
 
 
     FINANCE_DATE_CLASSIFIED(ClzConstant.FINANCE_DATE_QUERY + ".getClassified", ModelEnum.FINANCE_DATE.getKey(),"getClassified", ModelEnum.FINANCE_DATE.getValue() + "_根据条件查询分类汇总"),
@@ -148,7 +148,7 @@ public enum ModelFunctionEnum {
     FINANCE_YEAR_DOWNLOAD_MONTH_CLASSIFIED(ClzConstant.FINANCE_YEAR_QUERY + ".downloadClassifiedYear", ModelEnum.FINANCE_YEAR.getKey(),"downloadClassifiedYear", ModelEnum.FINANCE_YEAR.getValue() + "_下载某年分类汇总"),
     FINANCE_YEAR_DOWNLOAD_CLASSIFIED(ClzConstant.FINANCE_YEAR_QUERY + ".downloadClassified", ModelEnum.FINANCE_YEAR.getKey(),"downloadClassified", ModelEnum.FINANCE_YEAR.getValue() + "_下载分类汇总"),
     FINANCE_YEAR_GET_LAST_DOWNLOAD_COUNT(ClzConstant.FINANCE_YEAR_QUERY + ".getLastDownloadCount", ModelEnum.FINANCE_YEAR.getKey(),"getLastDownloadCount", ModelEnum.FINANCE_YEAR.getValue() + "_获取可导出excel次数"),
-    FINANCE_YEAR_MONTH_LIST(ClzConstant.FINANCE_YEAR_QUERY + ".getYearMonthList", ModelEnum.FINANCE_YEAR.getKey(),"getYearMonthList", ModelEnum.FINANCE_YEAR.getValue() + "_查询年月"),
+    FINANCE_YEAR_MONTH_CALENDAR(ClzConstant.FINANCE_YEAR_QUERY + ".getYearMonthList", ModelEnum.FINANCE_MONTH_CALENDAR.getKey(),"getYearMonthList", ModelEnum.FINANCE_MONTH_CALENDAR.getValue() + "_月历"),
 
 
     FINANCE_TRANSACTION_TYPE_ADD(ClzConstant.FINANCE_TRANSACTION_TYPE_COMMAND + ".add", ModelEnum.FINANCE_TRANSACTION_TYPE.getKey(),"add", ModelEnum.FINANCE_TRANSACTION_TYPE.getValue() + "_新增"),
@@ -263,7 +263,7 @@ public enum ModelFunctionEnum {
 
     PRODUCT_OUTPUT_YEAR_LIST(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".getPageList", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"getPageList", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "_查询列表"),
     PRODUCT_OUTPUT_YEAR_LIST_YEAR(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".getYearPageList", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"getYearPageList", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "_查询列表"),
-    PRODUCT_OUTPUT_YEAR_MONTH_LIST(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".getYearMonthList", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"getYearMonthList", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "_查询年月"),
+    PRODUCT_OUTPUT_YEAR_MONTH_CALENDAR(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".getYearMonthList", ModelEnum.PRODUCT_OUTPUT_MONTH_CALENDAR.getKey(),"getYearMonthList", ModelEnum.PRODUCT_OUTPUT_MONTH_CALENDAR.getValue() + "_月历"),
     PRODUCT_OUTPUT_YEAR_DOWNLOAD(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".download", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"download", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "下载"),
     PRODUCT_OUTPUT_YEAR_DOWNLOAD_DETAIL(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".downloadYearDetail", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"downloadYearDetail", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "下载某年明细"),
     PRODUCT_OUTPUT_YEAR_GET_SUM(ClzConstant.PRODUCT_OUTPUT_YEAR_QUERY + ".getSumNumber", ModelEnum.PRODUCT_OUTPUT_YEAR.getKey(),"getSumNumber", ModelEnum.PRODUCT_OUTPUT_YEAR.getValue() + "_查询某个计量物的汇总"),

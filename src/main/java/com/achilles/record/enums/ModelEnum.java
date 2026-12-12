@@ -20,6 +20,7 @@ public enum ModelEnum {
     FINANCE_DATE("finance_date","账务-天", 3),
     FINANCE_WEEK("finance_week","账务-周", 3),
     FINANCE_MONTH("finance_month","账务-月", 3),
+    FINANCE_MONTH_CALENDAR("finance_month_calendar","账务-月历", 3),
     FINANCE_SEASON("finance_season","账务-季", 4),
     FINANCE_YEAR("finance_year","账务-年", 4),
     FINANCE_TRANSACTION_TYPE("finance_transaction_type","收/支类型", 4),
@@ -37,6 +38,7 @@ public enum ModelEnum {
     PRODUCT_OUTPUT_DATE("product_output_date", "计量-日", 6),
     PRODUCT_OUTPUT_WEEK("product_output_week", "计量-周", 6),
     PRODUCT_OUTPUT_MONTH("product_output_month", "计量-月度", 6),
+    PRODUCT_OUTPUT_MONTH_CALENDAR("product_output_month_calendar","计量-月历", 6),
     PRODUCT_OUTPUT_YEAR("product_output_year", "计量-年度", 6),
     PRODUCT("product", "计量物", 7),
 
